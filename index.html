@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Steam View - Catálogo de Jogos da Steam">
+    <meta name="keywords" content="steam, jogos, catálogo, filtros">
+    
+    <title>Steam View - Catálogo de Jogos</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <span class="logo-icon">🎮</span>
+                <h1>Steam<span class="accent">View</span></h1>
+            </div>
+            
+            <div class="search-area">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    placeholder="Buscar jogo pelo nome..."
+                    aria-label="Buscar jogo"
+                >
+            </div>
+        </div>
+    </header>
+
+    <div class="layout-container">
+        <aside class="sidebar">
+            <h2>Gêneros</h2>
+            <ul id="genre-list">
+            </ul>
+        </aside>
+
+        <main class="content-area">
+            <div class="catalog-header">
+                <h2 id="catalog-title">Todos os Jogos</h2>
+                <span id="game-count">0 jogos encontrados</span>
+            </div>
+            
+            <section class="games-grid" id="games-grid">
+            </section>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 SteamView. Trabalho Prático de Desenvolvimento Front-End.</p>
+    </footer>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-card">
+            <button class="close-btn" id="close-modal" aria-label="Fechar modal">
+                &times;
+            </button>
+            <div class="modal-content" id="modal-content">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
